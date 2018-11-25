@@ -11,3 +11,4 @@ Welcome to the FloridGirls.github.io wiki!
 这是福珞小妹和莉达大姐的固定项目之> > “轧马路，去过早”
 
 10月份的秋天虽秋高气爽，但热气依旧氤氲在午日的街头。某日清早得空，小妹和大姐相约来到了大智路街头觅食，按照哪家店人头攒动哪家店就受欢迎好吃的判店准则，就这么随性地来到了一家汉味早点铺子👇👇
+![远记特色面馆](https://github.com/LinaZhou/FloridGirls.github.io/blob/master/IMG_20181023_100344.jpg)
